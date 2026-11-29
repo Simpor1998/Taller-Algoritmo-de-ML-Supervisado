@@ -1,0 +1,4 @@
+﻿modelo,cv_f1_media,cv_recall_media,f1,recall,delta_f1,delta_recall
+Regresión logística,0.877900,0.904800,0.807700,0.807700,-0.070200,-0.097100
+Árbol de decisión,0.891500,0.952400,0.842100,0.923100,-0.049400,-0.029300
+Random Forest,0.887100,0.942900,0.867900,0.884600,-0.019200,-0.058200

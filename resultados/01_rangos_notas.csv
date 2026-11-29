@@ -1,0 +1,4 @@
+﻿variable,min,max,rango_valido
+G1,3,19,True
+G2,0,19,True
+G3,0,20,True

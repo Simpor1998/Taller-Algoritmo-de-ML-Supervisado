@@ -1,0 +1,4 @@
+﻿modelo,C,class_weight,max_depth,min_samples_leaf,n_estimators,max_features
+Regresión logística,10.000000,balanced,,,,
+Árbol de decisión,,,3.000000,1.000000,,
+Random Forest,,balanced,5.000000,2.000000,200.000000,sqrt

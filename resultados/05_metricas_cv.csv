@@ -1,0 +1,4 @@
+﻿modelo,cv_f1_media,cv_f1_desv,cv_recall_media,cv_recall_desv,cv_precision_media,cv_precision_desv,cv_roc_auc_media,cv_roc_auc_desv,cv_accuracy_media,cv_accuracy_desv
+Regresión logística,0.877851,0.033732,0.904762,0.067344,0.855974,0.034786,0.969948,0.014009,0.917808,0.020593
+Árbol de decisión,0.891511,0.048654,0.952381,0.073771,0.842227,0.060896,0.962077,0.028322,0.924008,0.032455
+Random Forest,0.887107,0.031784,0.942857,0.055533,0.842149,0.059339,0.961520,0.016564,0.920883,0.022453

@@ -1,0 +1,13 @@
+# Entorno virtual (no versionar; se recrea con requirements.txt)
+.venv/
+venv/
+env/
+
+# Cachés de Python y de notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db

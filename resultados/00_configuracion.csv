@@ -1,0 +1,17 @@
+﻿elemento,valor
+fuente,UCI Student Performance / data/student-mat.csv
+filas_originales,395
+filas_entrenamiento,316
+filas_prueba,79
+clase_positiva,riesgo de reprobación (G3 < 10)
+semilla,42
+division,80/20 estratificada
+validacion,"StratifiedKFold(5, shuffle=True, random_state=42)"
+criterio_seleccion,F1 CV; métrica principal de evaluación: recall
+python,3.12.10
+numpy,2.4.6
+pandas,3.0.3
+scikit_learn,1.9.1
+matplotlib,3.10.9
+seaborn,0.13.2
+proporcion_riesgo_entrenamiento,0.3291

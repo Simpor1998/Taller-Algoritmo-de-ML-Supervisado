@@ -1,0 +1,30 @@
+test_crear_objetivo_excluye_g3_y_invierte_riesgo (test_datos.TestPreparacionDatos.test_crear_objetivo_excluye_g3_y_invierte_riesgo) ... ok
+test_dividir_datos_es_estratificado_y_sin_solape (test_datos.TestPreparacionDatos.test_dividir_datos_es_estratificado_y_sin_solape) ... ok
+test_limpiar_datos_convierte_binarias_y_descarta_invalidos (test_datos.TestPreparacionDatos.test_limpiar_datos_convierte_binarias_y_descarta_invalidos) ... ok
+test_metricas_binarias_coinciden_con_calculo_manual (test_evaluacion.TestMetricas.test_metricas_binarias_coinciden_con_calculo_manual) ... ok
+test_existe_y_es_notebook_valido (test_glosario.TestGlosario.test_existe_y_es_notebook_valido) ... ok
+test_incluye_definiciones_suficientes (test_glosario.TestGlosario.test_incluye_definiciones_suficientes) ... ok
+test_incluye_los_terminos_clave (test_glosario.TestGlosario.test_incluye_los_terminos_clave) ... ok
+test_sin_rutas_absolutas (test_glosario.TestGlosario.test_sin_rutas_absolutas) ... ok
+test_tiene_al_menos_8_secciones (test_glosario.TestGlosario.test_tiene_al_menos_8_secciones) ... ok
+test_cifras_de_prueba_coinciden_con_csv (test_informe.TestInforme.test_cifras_de_prueba_coinciden_con_csv) ... ok
+test_figuras_referenciadas_existen (test_informe.TestInforme.test_figuras_referenciadas_existen) ... ok
+test_g3_no_aparece_en_los_predictores (test_informe.TestInforme.test_g3_no_aparece_en_los_predictores) ... ok
+test_resumen_entre_120_y_180_palabras (test_informe.TestInforme.test_resumen_entre_120_y_180_palabras) ... ok
+test_secciones_obligatorias_presentes (test_informe.TestInforme.test_secciones_obligatorias_presentes) ... ok
+test_categoria_nueva_en_prueba_no_genera_error (test_modelos.TestPipelines.test_categoria_nueva_en_prueba_no_genera_error) ... ok
+test_semilla_fija_hace_reproducible_el_modelo (test_modelos.TestPipelines.test_semilla_fija_hace_reproducible_el_modelo) ... ok
+test_solo_logistica_escala_las_numericas (test_modelos.TestPipelines.test_solo_logistica_escala_las_numericas) ... ok
+test_contiene_el_informe_completo (test_notebook.TestNotebook.test_contiene_el_informe_completo)
+El notebook es el entregable: debe incluir todas las secciones del .md. ... ok
+test_incluye_comentarios_en_espanol (test_notebook.TestNotebook.test_incluye_comentarios_en_espanol) ... ok
+test_muestra_imports_y_llamadas_reales (test_notebook.TestNotebook.test_muestra_imports_y_llamadas_reales) ... ok
+test_notebook_existe_y_es_json_valido (test_notebook.TestNotebook.test_notebook_existe_y_es_json_valido) ... ok
+test_referencia_las_9_figuras (test_notebook.TestNotebook.test_referencia_las_9_figuras) ... ok
+test_sin_rutas_absolutas (test_notebook.TestNotebook.test_sin_rutas_absolutas) ... ok
+test_tiene_al_menos_15_celdas (test_notebook.TestNotebook.test_tiene_al_menos_15_celdas) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.532s
+
+OK
